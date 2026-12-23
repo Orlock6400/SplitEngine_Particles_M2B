@@ -16,7 +16,7 @@ file(GLOB_RECURSE SOURCES CONFIGURE_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/*.cpp")
 file(GLOB_RECURSE HEADERS CONFIGURE_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/*.h")
 
 # Create Engine library
-add_library (Engine ${SOURCES} ${HEADERS})
+add_library (Engine ${SOURCES} ${HEADERS} "Particles/Particle.h")
 target_include_directories(Engine PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}")
 target_link_libraries(Engine PUBLIC glm::glm)
 target_link_libraries(Engine PUBLIC SDL3::SDL3)
